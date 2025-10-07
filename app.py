@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return '<h1>Hello, DevOps Intern! My CI/CD Pipeline is Working!</h1>'
+    return '<h1>"Hello, DevOps Intern! Pipeline v2 is Working!"</h1>'
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
